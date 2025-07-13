@@ -1,0 +1,12 @@
+[package]
+name = "mobile-crates"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+resolver = "3"
+members = ["app-storage"]
+
+[dependencies]
+[target.'cfg(target_vendor = "apple")'.dependencies]
+objc2-foundation = "0.3.0"

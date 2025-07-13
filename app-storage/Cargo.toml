@@ -1,0 +1,11 @@
+[package]
+name = "mobile-app-storage"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+[target.'cfg(target_vendor = "apple")'.dependencies]
+objc2-foundation = "0.3.0"
+
+[target.'cfg(target_os = "android")'.dependencies]
+jni = "0.21.1"
