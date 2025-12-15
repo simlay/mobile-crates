@@ -32,13 +32,13 @@ jobs:
         run: |
           make screenshot
         # xcrun simctl io booted screenshot screenshot.png
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         id: screenshot
         with:
           name: screenshot
           path: screenshot.png
           compression-level: 0 # no compression
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         id: app-logs
         with:
           name: app-logs
@@ -64,13 +64,13 @@ jobs:
         run: |
           xcrun simctl list devices booted
           make -C ./swift-example/ screenshot
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         id: swift-screenshot
         with:
           name: swift-screenshot
           path: swift-example/swift-screenshot.png
           compression-level: 0 # no compression
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         id: swift-app-logs
         with:
           name: swift-app-logs
